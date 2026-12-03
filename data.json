@@ -10,7 +10,18 @@
     "PlannedDate": "2026-11-21T00:00:00",
     "Remarks": "For AURA 5.1 system.\r\n\r\n****APPROVED****",
     "Deducted": true,
-    "Approval": "Approved"
+    "Approval": "Approved",
+    "CompletionLog": [
+      {
+        "MID": "MID20393",
+        "Done": true
+      },
+      {
+        "MID": "MID20351",
+        "Done": true
+      }
+    ],
+    "Completed": true
   },
   "materials": [
     {
