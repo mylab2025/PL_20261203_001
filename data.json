@@ -3,11 +3,14 @@
     "PurchaseListID": "PL_20261203_001",
     "CreatedOn": "2026-12-03T08:15:23.8688871Z",
     "CreatedBy": "k64121947",
+    "EditedBy": "k64121947",
+    "EditedOn": "2026-12-03T08:18:07.8817243Z",
     "TotalEstimation": 1270.0,
     "Status": "Ready",
     "PlannedDate": "2026-11-21T00:00:00",
-    "Remarks": "For AURA 5.1 system.",
-    "Deducted": true
+    "Remarks": "For AURA 5.1 system.\r\n\r\n****APPROVED****",
+    "Deducted": true,
+    "Approval": "Approved"
   },
   "materials": [
     {
