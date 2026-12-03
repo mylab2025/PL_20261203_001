@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "PurchaseListID": "PL_20261203_001",
+    "CreatedOn": "2026-12-03T08:15:23.8688871Z",
+    "CreatedBy": "k64121947",
+    "TotalEstimation": 1270.0,
+    "Status": "Ready",
+    "PlannedDate": "2026-11-21T00:00:00",
+    "Remarks": "For AURA 5.1 system.",
+    "Deducted": true
+  },
+  "materials": [
+    {
+      "SlNo": 1,
+      "MID": "MID20393",
+      "Title": "2.0 - 5.1 AUDIO DSP - ADUA1701 \u0026 PCM5102A",
+      "PartNumber": "SHK01",
+      "Manufacturer": "Sree Hari Krishna - Erode",
+      "SupplierType": "Online",
+      "SupplierName": "Whatsapp-7904894828",
+      "Quantity": 1,
+      "UnitCost": 1200.0,
+      "Estimation": 1200.0
+    },
+    {
+      "SlNo": 2,
+      "MID": "MID20351",
+      "Title": "Delivary Charges For PL",
+      "PartNumber": "NA",
+      "Manufacturer": "NA",
+      "SupplierType": null,
+      "SupplierName": null,
+      "Quantity": 1,
+      "UnitCost": 70.0,
+      "Estimation": 70.0
+    }
+  ]
+}
